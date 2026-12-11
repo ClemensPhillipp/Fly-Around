@@ -2,6 +2,8 @@
 
 Fly Around is a Mini-Fair model of a tower swing ride. An Arduino Uno runs the lift and gondolas. An independent ESP32-C6 animates four OLEDs around the top of the tower.
 
+[Browse the mini-fair model catalog](https://mini-fair.com/en/models/).
+
 | Sketch | Board | Purpose |
 | --- | --- | --- |
 | [Fly_Around.ino](Fly_Around/Fly_Around.ino) | Arduino Uno / Keyestudio UNO R3 328 Plus | Automatic ride cycle, two DC motors and two limit switches |
